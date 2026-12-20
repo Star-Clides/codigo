@@ -1,0 +1,108 @@
+{
+  "livros": [
+    {
+      "id": 1,
+      "titulo": "Uirapuru",
+      "preco": "R$ 30,00",
+      "sinopse": "Uirapuru é um romance em labaredas. Nelas, e por meio delas, o protagonista Léo evoca a memória, o afeto e o imaginário em busca de sua origem.",
+      "classeFrente": "l1",
+      "classeTras": "l11"
+    },
+    {
+      "id": 2,
+      "titulo": "Coraline",
+      "preco": "R$ 50,00",
+      "sinopse": "Coraline se muda com os pais para uma casa antiga. Os pais estão sempre ocupados e com pouco tempo para ela. Explorando o local, ela descobre uma porta misteriosa trancada por tijolos.",
+      "classeFrente": "l2",
+      "classeTras": "l22"
+    },
+    {
+      "id": 3,
+      "titulo": "Extraordinário",
+      "preco": "R$ 30,00",
+      "sinopse": "Conta a história de August Pullman (Auggie), um menino de 10 anos que nasceu com uma síndrome genética rara responsável por causar uma severa deformidade facial.",
+      "classeFrente": "l3",
+      "classeTras": "l33"
+    },
+    {
+      "id": 4,
+      "titulo": "IT a coisa",
+      "preco": "R$ 70,00",
+      "sinopse": "A história segue as experiências de sete crianças, que são aterrorizadas por uma entidade maligna que explora os medos de suas vítimas para se disfarçar enquanto caçam suas presas.",
+      "classeFrente": "l4",
+      "classeTras": "l44"
+    },
+    {
+      "id": 5,
+      "titulo": "Amaldiçoado",
+      "preco": "R$ 40,00",
+      "sinopse": "Acusado injustamente de matar a namorada, Ig Perrish acorda com chifres sobrenaturais que forçam as pessoas a confessarem seus segredos perversos, ele esse dom para achar o verdadeiro assassino.",
+      "classeFrente": "l5",
+      "classeTras": "l55"
+    },
+    {
+      "id": 6,
+      "titulo": "Macunaíma",
+      "preco": "R$ 30,00",
+      "sinopse": "Macunaíma é Índio nascido na Floresta Amazônica, após de perder a muiraquitã dada por sua companheira, ele decide ir até a cidade de São Paulo para recuperar o amuleto.",
+      "classeFrente": "l6",
+      "classeTras": "l66"
+    }
+  ],
+  "boxes": [
+    {
+      "id": 1,
+      "titulo": "Percy Jackson e os olimpianos",
+      "preco": "R$ 250,00",
+      "sinopse": "Percy Jackson e os olimpianos é uma série literária composta por cinco livros de aventura, romance, suspense e fantasia, escrita por Rick Riordan, que retrata a mitologia grega no século XXI.",
+      "classeFrente": "b1",
+      "classeTras": "b11",
+      "classeExtra": ""
+    },
+    {
+      "id": 2,
+      "titulo": "Anne de Green Gables",
+      "preco": "R$ 400,00",
+      "sinopse": "Anne Shirley é uma órfã, ruiva, muito imaginativa e tagarela, enviada por engano para a fazenda Green Gables, na vila de Avonlea. Os irmãos idosos Matthew e Marilla Cuthbert queriam adotar um garoto para ajudar no campo, mas acabam se afeiçoando à menina. A coleção de 13 livros acompanha sua vida.",
+      "classeFrente": "b2",
+      "classeTras": "b22",
+      "classeExtra": "fe"
+    },
+    {
+      "id": 3,
+      "titulo": "O castelo animado",
+      "preco": "R$ 150,00",
+      "sinopse": "O Castelo Animado é um clássico de fantasia infantojuvenil. A obra inspirou a adaptação cinematográfica de mesmo nome lançada em 2004 pelo Studio Ghibli. O Box contém outras duas histórias do mesmo universo.",
+      "classeFrente": "b3",
+      "classeTras": "b33",
+      "classeExtra": ""
+    },
+    {
+      "id": 4,
+      "titulo": "Harry Potter",
+      "preco": "R$ 700,00",
+      "sinopse": "O box de livros de Harry Potter reúne a saga completa escrita por J.K. Rowling em 7 volumes, acompanhando a jornada de um garoto órfão que descobre ser um bruxo aos 11 anos e é levado para a Escola de Magia e Bruxaria de Hogwarts, onde faz amizade com Rony Weasley e Hermione Granger.",
+      "classeFrente": "b4",
+      "classeTras": "b44",
+      "classeExtra": "fe"
+    },
+    {
+      "id": 5,
+      "titulo": "Jogos Vorazes",
+      "preco": "R$ 300,00",
+      "sinopse": "4 Livros que se passam em um futuro distópico na nação de Panem, construída sobre os escombros da América do Norte, onde uma metrópole opressora chamada Capital comanda doze distritos empobrecidos.",
+      "classeFrente": "b5",
+      "classeTras": "b55",
+      "classeExtra": "fe2"
+    },
+    {
+      "id": 6,
+      "titulo": "OS heróis do Olimpo",
+      "preco": "R$ 260,00",
+      "sinopse": "É uma série de 5 livros escrita por Rick Riordan e sequência direta de Percy Jackson e os Olimpianos, focando na união de semideuses gregos e romanos contra a deusa primordial Gaia",
+      "classeFrente": "b6",
+      "classeTras": "b66",
+      "classeExtra": ""
+    }
+  ]
+}
